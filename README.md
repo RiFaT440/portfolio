@@ -2,8 +2,6 @@
 
 Personal portfolio of **A S M Tanvir Hossain (Rifat)**, a web developer who bridges software engineering and scientific simulation.
 
-**Live site:** [https://RiFaT440.github.io/](https://rifat440.github.io/portfolio/)
-
 ## Features
 
 - Clean, minimal one-page design with a dark and light theme (icon toggle in the header)
